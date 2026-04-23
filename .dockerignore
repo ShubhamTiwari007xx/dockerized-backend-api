@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+test.rest
+docker-compose.yaml
+index.js
+src/generated

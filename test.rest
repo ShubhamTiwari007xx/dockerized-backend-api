@@ -1,0 +1,63 @@
+# ###
+
+# GET http://localhost:3000/theboys
+
+# ###
+# POST http://localhost:3000/api/data1
+# Content-Type: application/json
+
+# {
+#     "name": "John Doe"
+# }
+
+
+# ###
+# DELETE http://localhost:3000/api/data1
+# Content-Type: application/json  
+
+
+###
+
+GET http://localhost:3000
+
+
+###
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "ranbir",
+    "password": "rest"
+}
+
+
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json  
+
+{
+    "username": "ranbir",
+    "password": "rest"
+}
+###
+POST http://localhost:3000/auth/todos
+Content-Type: application/json  
+
+###
+POST  http://localhost:3000/todos
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaWF0IjoxNzc2Njc3NDE5LCJleHAiOjE3NzY3NjM4MTl9.kNkNgZ-0v-VwhzQ5D81F3-Z16vU_piT_oberzfVln2Q
+Content-Type: application/json
+
+{
+    "title": "Complete REST API",
+    "task": "coding"
+}
+
+###
+PUT http://localhost:3000/todos/21
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaWF0IjoxNzc2Njc3NDE5LCJleHAiOjE3NzY3NjM4MTl9.kNkNgZ-0v-VwhzQ5D81F3-Z16vU_piT_oberzfVln2Q
+Content-Type: application/json
+
+{
+    "completed": 0
+    }
