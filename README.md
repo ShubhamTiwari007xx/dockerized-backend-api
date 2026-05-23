@@ -21,7 +21,7 @@ Designed with production-level practices including modular architecture, ORM int
 ## ⚙️ Features
 
 - Modular REST API architecture
-- Prisma ORM for database management
+- Prisma ORM for database management using postgres
 - PostgreSQL container integration
 - Dockerized environment for consistency
 - Clean folder structure (routes, middleware, services)
